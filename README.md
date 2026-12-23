@@ -76,3 +76,12 @@ Streamlit will print a local URL (typically `http://localhost:8501`) that opens 
    $$|+\rangle = \frac{|0\rangle + |1\rangle}{\sqrt{2}}$$
 3. **Measurement**: Measuring `q₀` collapses the superposition into classical bit `0` or `1`, each with a theoretical probability of **50%**.
 4. **Repeated Shots**: Running the circuit for `100`, `500`, `1000`, or `5000` shots collects independent simulated outcomes and visualizes how empirical frequencies approach 50%.
+
+
+---
+
+## Live Demo
+
+Try the Quantum Coin Flip application here:
+
+[Open Quantum Coin Flip Website](https://quantum-coin-flip-vnv6v2ikrqgnvzxnyzqf3u.streamlit.app/)
